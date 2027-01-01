@@ -5889,7 +5889,7 @@ dependencies = [
 [[package]]
 name = "solana-transaction-executor"
 version = "0.0.1"
-source = "git+https://github.com/marinade-finance/solana-transaction-executor?tag=solana-4.3.x#5448c4646920a358eb61cd222834b736f9fb3709"
+source = "git+https://github.com/marinade-finance/solana-transaction-executor?tag=solana-4.3.x#d60c2c9526032c591aa0ccea4b5d89bf8d2e47ec"
 dependencies = [
  "anyhow",
  "async-trait",
